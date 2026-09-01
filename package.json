@@ -30,7 +30,7 @@
 		"@types/node": "^26.1.0",
 		"@typescript-eslint/eslint-plugin": "^8.62.1",
 		"@typescript-eslint/parser": "^8.58.2",
-		"daisyui": "^5.5.20",
+		"daisyui": "^5.7.22",
 		"eslint": "^10.6.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.20.0",
@@ -51,7 +51,7 @@
 		"svelte-sonner": "^1.1.1",
 		"sveltekit-superforms": "^2.30.1",
 		"tailwind-merge": "^3.6.0",
-		"zod": "^4.4.3"
+		"zod": "^4.5.2"
 	},
 	"type": "module"
 }
